@@ -1,0 +1,9 @@
+{
+  "name": "owlv2_base",
+  "model": "owlv2",
+  "model_id": "google/owlv2-base-patch16-ensemble",
+  "revision": "cfd3195ba4ea9592eec887ded089f4c08eff231d",
+  "prompt": ["a photo of a butterfly"],
+  "box_threshold": 0.05,
+  "postprocess": {"score_threshold": 0.2}
+}

@@ -1,0 +1,6 @@
+-r requirements-eval.txt
+requests>=2.31
+torch>=2.5
+torchvision
+transformers>=4.57,<6
+accelerate

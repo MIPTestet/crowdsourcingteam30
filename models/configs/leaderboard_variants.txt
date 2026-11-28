@@ -1,0 +1,17 @@
+gdino_tiny__t040|gdino_tiny|--score-threshold 0.40
+gdino_tiny__t040_nms05_exp04|gdino_tiny|--score-threshold 0.40 --nms-iou 0.5 --expand 0.04
+gdino_tiny_moth__t035_nms05|gdino_tiny_moth|--score-threshold 0.35 --nms-iou 0.5
+gdino_tiny_distract__t020_nms05|gdino_tiny_distract|--score-threshold 0.20 --nms-iou 0.5 --keep-labels butterfly moth
+owlv2_base__t030|owlv2_base|--score-threshold 0.30
+owlv2_base__t030_nms05|owlv2_base|--score-threshold 0.30 --nms-iou 0.5
+owlv2_base__t030_nms05_exp04|owlv2_base|--score-threshold 0.30 --nms-iou 0.5 --expand 0.04
+owlv2_base_distract__t030_nms05|owlv2_base_distract|--score-threshold 0.30 --nms-iou 0.5 --keep-labels "a photo of a butterfly" "a photo of a moth"
+owlv2_base_distract__t030_nms05_exp04|owlv2_base_distract|--score-threshold 0.30 --nms-iou 0.5 --expand 0.04 --keep-labels "a photo of a butterfly" "a photo of a moth"
+owlv2_base_distract__t030_nms05_exp04_nogroup08|owlv2_base_distract|--score-threshold 0.30 --nms-iou 0.5 --expand 0.04 --drop-group-boxes 0.8 --keep-labels "a photo of a butterfly" "a photo of a moth"
+qwen3vl_2b__raw|qwen3vl_2b|
+qwen3vl_2b__nms05|qwen3vl_2b|--nms-iou 0.5
+qwen3vl_2b__nms05_exp04|qwen3vl_2b|--nms-iou 0.5 --expand 0.04
+qwen3vl_2b__nms05_exp04_nogroup08|qwen3vl_2b|--nms-iou 0.5 --expand 0.04 --drop-group-boxes 0.8
+owlv2_large__t040_nms05_exp04|owlv2_large|--score-threshold 0.40 --nms-iou 0.5 --expand 0.04
+owlv2_large_distract__t040_nms05_exp04|owlv2_large_distract|--score-threshold 0.40 --nms-iou 0.5 --expand 0.04 --keep-labels "a photo of a butterfly" "a photo of a moth"
+qwen3vl_2b_short__nms05_exp04|qwen3vl_2b_short|--nms-iou 0.5 --expand 0.04

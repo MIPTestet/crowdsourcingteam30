@@ -1,0 +1,11 @@
+{
+  "name": "qwen3vl_2b_short",
+  "model": "qwen3vl",
+  "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+  "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+  "prompt": "Locate every butterfly in the image and output the bounding boxes in JSON format: [{\"bbox_2d\": [x1, y1, x2, y2], \"label\": \"butterfly\"}]. If there are none, output [].",
+  "coord_scale": 1000,
+  "max_new_tokens": 512,
+  "load_in_4bit": false,
+  "postprocess": {}
+}

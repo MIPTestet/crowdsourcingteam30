@@ -1,0 +1,28 @@
+{
+  "config": {
+    "name": "gdino_tiny_moth",
+    "model": "gdino",
+    "model_id": "IDEA-Research/grounding-dino-tiny",
+    "revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+    "prompt": "butterfly. moth.",
+    "box_threshold": 0.1,
+    "postprocess": {
+      "score_threshold": 0.35
+    },
+    "_model_path": "hf_models/gdino_tiny"
+  },
+  "config_path": "configs/gdino_tiny_moth.json",
+  "resolved_revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+  "images_dir": "data/images/bbox_main",
+  "n_photos": 400,
+  "n_errors": 0,
+  "device": "cuda",
+  "device_name": "NVIDIA H200",
+  "torch": "2.13.0+cu130",
+  "transformers": "5.14.1",
+  "python": "3.12.13",
+  "model_load_s": 6.3,
+  "total_infer_s": 106.51,
+  "mean_s_per_image": 0.2663,
+  "finished_utc": "2026-11-20T12:39:45.321644+00:00"
+}

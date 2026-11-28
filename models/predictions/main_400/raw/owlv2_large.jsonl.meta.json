@@ -1,0 +1,30 @@
+{
+  "config": {
+    "name": "owlv2_large",
+    "model": "owlv2",
+    "model_id": "google/owlv2-large-patch14-ensemble",
+    "revision": "95e26936e865f87db1742128404b3c035d47d89d",
+    "prompt": [
+      "a photo of a butterfly"
+    ],
+    "box_threshold": 0.05,
+    "postprocess": {
+      "score_threshold": 0.2
+    },
+    "_model_path": "hf_models/owlv2_large"
+  },
+  "config_path": "configs/owlv2_large.json",
+  "resolved_revision": "95e26936e865f87db1742128404b3c035d47d89d",
+  "images_dir": "data/images/bbox_main",
+  "n_photos": 400,
+  "n_errors": 0,
+  "device": "cuda",
+  "device_name": "NVIDIA H200",
+  "torch": "2.13.0+cu130",
+  "transformers": "5.14.1",
+  "python": "3.12.13",
+  "model_load_s": 5.12,
+  "total_infer_s": 241.97,
+  "mean_s_per_image": 0.6049,
+  "finished_utc": "2026-11-20T13:15:27.304545+00:00"
+}

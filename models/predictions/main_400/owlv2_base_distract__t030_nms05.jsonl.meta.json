@@ -1,0 +1,53 @@
+{
+  "raw": "predictions/main_400/raw/owlv2_base_distract.jsonl",
+  "postprocess": {
+    "score_threshold": 0.3,
+    "nms_iou": 0.5,
+    "keep_labels": [
+      "a photo of a butterfly",
+      "a photo of a moth"
+    ]
+  },
+  "raw_meta": {
+    "config": {
+      "name": "owlv2_base_distract",
+      "model": "owlv2",
+      "model_id": "google/owlv2-base-patch16-ensemble",
+      "revision": "cfd3195ba4ea9592eec887ded089f4c08eff231d",
+      "prompt": [
+        "a photo of a butterfly",
+        "a photo of a moth",
+        "a photo of a caterpillar",
+        "a photo of a dragonfly",
+        "a photo of a bee",
+        "a photo of a wasp",
+        "a photo of a fly",
+        "a photo of a beetle",
+        "a photo of a flower"
+      ],
+      "box_threshold": 0.05,
+      "postprocess": {
+        "score_threshold": 0.2,
+        "keep_labels": [
+          "a photo of a butterfly",
+          "a photo of a moth"
+        ]
+      },
+      "_model_path": "hf_models/owlv2_base"
+    },
+    "config_path": "configs/owlv2_base_distract.json",
+    "resolved_revision": "cfd3195ba4ea9592eec887ded089f4c08eff231d",
+    "images_dir": "data/images/bbox_main",
+    "n_photos": 400,
+    "n_errors": 0,
+    "device": "cuda",
+    "device_name": "NVIDIA H200",
+    "torch": "2.13.0+cu130",
+    "transformers": "5.14.1",
+    "python": "3.12.13",
+    "model_load_s": 4.42,
+    "total_infer_s": 83.19,
+    "mean_s_per_image": 0.208,
+    "finished_utc": "2026-11-20T12:45:00.204813+00:00"
+  }
+}

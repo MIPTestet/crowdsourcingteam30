@@ -1,0 +1,11 @@
+{
+  "name": "qwen3vl_2b",
+  "model": "qwen3vl",
+  "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+  "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+  "prompt": "Detect every adult butterfly or moth in this image. Draw one tight box per individual, covering its visible wings, body and antennae. Do not box caterpillars, pupae, other insects (dragonflies, bees, wasps, flies) or shadows. Answer only with a JSON list like [{\"bbox_2d\": [x1, y1, x2, y2], \"label\": \"butterfly\"}]. If there are no adult butterflies or moths, answer [].",
+  "coord_scale": 1000,
+  "max_new_tokens": 512,
+  "load_in_4bit": false,
+  "postprocess": {}
+}

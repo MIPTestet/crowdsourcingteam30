@@ -1,0 +1,25 @@
+{
+  "name": "owlv2_large_distract",
+  "model": "owlv2",
+  "model_id": "google/owlv2-large-patch14-ensemble",
+  "revision": "95e26936e865f87db1742128404b3c035d47d89d",
+  "prompt": [
+    "a photo of a butterfly",
+    "a photo of a moth",
+    "a photo of a caterpillar",
+    "a photo of a dragonfly",
+    "a photo of a bee",
+    "a photo of a wasp",
+    "a photo of a fly",
+    "a photo of a beetle",
+    "a photo of a flower"
+  ],
+  "box_threshold": 0.05,
+  "postprocess": {
+    "score_threshold": 0.2,
+    "keep_labels": [
+      "a photo of a butterfly",
+      "a photo of a moth"
+    ]
+  }
+}

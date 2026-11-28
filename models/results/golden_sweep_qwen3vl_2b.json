@@ -1,0 +1,406 @@
+{
+  "raw": "predictions/main_400/raw/qwen3vl_2b.jsonl",
+  "gt": "results/review/golden_set.jsonl",
+  "rows": [
+    {
+      "score_threshold": 0.0,
+      "nms_iou": null,
+      "expand": 0.0,
+      "F1@0.5": 0.9155313351498637,
+      "precision": 0.9130434782608695,
+      "recall": 0.9180327868852459,
+      "F1@0.75": 0.7166212534059946,
+      "TP": 336,
+      "FP": 32,
+      "FN": 30,
+      "FP_on_neg": 14,
+      "neg_photos_with_FP": 7,
+      "by_group_F1": {
+        "multi_or_occluded": 0.805,
+        "small_or_camouflaged": 0.975,
+        "moth_adult": 0.957,
+        "butterfly_standard": 0.984
+      },
+      "by_group_FP_neg": {
+        "hard_neg_lookalike": 1,
+        "hard_neg_immature": 0,
+        "empty_habitat": 0
+      }
+    },
+    {
+      "score_threshold": 0.0,
+      "nms_iou": 0.3,
+      "expand": 0.0,
+      "F1@0.5": 0.9228650137741047,
+      "precision": 0.9305555555555556,
+      "recall": 0.9153005464480874,
+      "F1@0.75": 0.71900826446281,
+      "TP": 335,
+      "FP": 25,
+      "FN": 31,
+      "FP_on_neg": 14,
+      "neg_photos_with_FP": 7,
+      "by_group_F1": {
+        "multi_or_occluded": 0.823,
+        "small_or_camouflaged": 0.975,
+        "moth_adult": 0.957,
+        "butterfly_standard": 0.984
+      },
+      "by_group_FP_neg": {
+        "hard_neg_lookalike": 1,
+        "hard_neg_immature": 0,
+        "empty_habitat": 0
+      }
+    },
+    {
+      "score_threshold": 0.0,
+      "nms_iou": 0.5,
+      "expand": 0.0,
+      "F1@0.5": 0.9243466299862448,
+      "precision": 0.9307479224376731,
+      "recall": 0.9180327868852459,
+      "F1@0.75": 0.7207702888583218,
+      "TP": 336,
+      "FP": 25,
+      "FN": 30,
+      "FP_on_neg": 14,
+      "neg_photos_with_FP": 7,
+      "by_group_F1": {
+        "multi_or_occluded": 0.828,
+        "small_or_camouflaged": 0.975,
+        "moth_adult": 0.957,
+        "butterfly_standard": 0.984
+      },
+      "by_group_FP_neg": {
+        "hard_neg_lookalike": 1,
+        "hard_neg_immature": 0,
+        "empty_habitat": 0
+      }
+    },
+    {
+      "score_threshold": 0.0,
+      "nms_iou": 0.7,
+      "expand": 0.0,
+      "F1@0.5": 0.9205479452054794,
+      "precision": 0.9230769230769231,
+      "recall": 0.9180327868852459,
+      "F1@0.75": 0.7205479452054795,
+      "TP": 336,
+      "FP": 28,
+      "FN": 30,
+      "FP_on_neg": 14,
+      "neg_photos_with_FP": 7,
+      "by_group_F1": {
+        "multi_or_occluded": 0.818,
+        "small_or_camouflaged": 0.975,
+        "moth_adult": 0.957,
+        "butterfly_standard": 0.984
+      },
+      "by_group_FP_neg": {
+        "hard_neg_lookalike": 1,
+        "hard_neg_immature": 0,
+        "empty_habitat": 0
+      }
+    },
+    {
+      "score_threshold": 0.0,
+      "nms_iou": null,
+      "expand": 0.01,
+      "F1@0.5": 0.9128065395095368,
+      "precision": 0.9103260869565217,
+      "recall": 0.9153005464480874,
+      "F1@0.75": 0.7384196185286104,
+      "TP": 335,
+      "FP": 33,
+      "FN": 31,
+      "FP_on_neg": 14,
+      "neg_photos_with_FP": 7,
+      "by_group_F1": {
+        "multi_or_occluded": 0.797,
+        "small_or_camouflaged": 0.975,
+        "moth_adult": 0.957,
+        "butterfly_standard": 0.984
+      },
+      "by_group_FP_neg": {
+        "hard_neg_lookalike": 1,
+        "hard_neg_immature": 0,
+        "empty_habitat": 0
+      }
+    },
+    {
+      "score_threshold": 0.0,
+      "nms_iou": 0.3,
+      "expand": 0.01,
+      "F1@0.5": 0.9201101928374655,
+      "precision": 0.9277777777777778,
+      "recall": 0.912568306010929,
+      "F1@0.75": 0.7410468319559229,
+      "TP": 334,
+      "FP": 26,
+      "FN": 32,
+      "FP_on_neg": 14,
+      "neg_photos_with_FP": 7,
+      "by_group_F1": {
+        "multi_or_occluded": 0.815,
+        "small_or_camouflaged": 0.975,
+        "moth_adult": 0.957,
+        "butterfly_standard": 0.984
+      },
+      "by_group_FP_neg": {
+        "hard_neg_lookalike": 1,
+        "hard_neg_immature": 0,
+        "empty_habitat": 0
+      }
+    },
+    {
+      "score_threshold": 0.0,
+      "nms_iou": 0.5,
+      "expand": 0.01,
+      "F1@0.5": 0.921595598349381,
+      "precision": 0.9279778393351801,
+      "recall": 0.9153005464480874,
+      "F1@0.75": 0.7427785419532325,
+      "TP": 335,
+      "FP": 26,
+      "FN": 31,
+      "FP_on_neg": 14,
+      "neg_photos_with_FP": 7,
+      "by_group_F1": {
+        "multi_or_occluded": 0.82,
+        "small_or_camouflaged": 0.975,
+        "moth_adult": 0.957,
+        "butterfly_standard": 0.984
+      },
+      "by_group_FP_neg": {
+        "hard_neg_lookalike": 1,
+        "hard_neg_immature": 0,
+        "empty_habitat": 0
+      }
+    },
+    {
+      "score_threshold": 0.0,
+      "nms_iou": 0.7,
+      "expand": 0.01,
+      "F1@0.5": 0.9178082191780822,
+      "precision": 0.9203296703296703,
+      "recall": 0.9153005464480874,
+      "F1@0.75": 0.7424657534246575,
+      "TP": 335,
+      "FP": 29,
+      "FN": 31,
+      "FP_on_neg": 14,
+      "neg_photos_with_FP": 7,
+      "by_group_F1": {
+        "multi_or_occluded": 0.81,
+        "small_or_camouflaged": 0.975,
+        "moth_adult": 0.957,
+        "butterfly_standard": 0.984
+      },
+      "by_group_FP_neg": {
+        "hard_neg_lookalike": 1,
+        "hard_neg_immature": 0,
+        "empty_habitat": 0
+      }
+    },
+    {
+      "score_threshold": 0.0,
+      "nms_iou": null,
+      "expand": 0.02,
+      "F1@0.5": 0.9128065395095368,
+      "precision": 0.9103260869565217,
+      "recall": 0.9153005464480874,
+      "F1@0.75": 0.7574931880108992,
+      "TP": 335,
+      "FP": 33,
+      "FN": 31,
+      "FP_on_neg": 14,
+      "neg_photos_with_FP": 7,
+      "by_group_F1": {
+        "multi_or_occluded": 0.797,
+        "small_or_camouflaged": 0.975,
+        "moth_adult": 0.957,
+        "butterfly_standard": 0.984
+      },
+      "by_group_FP_neg": {
+        "hard_neg_lookalike": 1,
+        "hard_neg_immature": 0,
+        "empty_habitat": 0
+      }
+    },
+    {
+      "score_threshold": 0.0,
+      "nms_iou": 0.3,
+      "expand": 0.02,
+      "F1@0.5": 0.9201101928374655,
+      "precision": 0.9277777777777778,
+      "recall": 0.912568306010929,
+      "F1@0.75": 0.7603305785123967,
+      "TP": 334,
+      "FP": 26,
+      "FN": 32,
+      "FP_on_neg": 14,
+      "neg_photos_with_FP": 7,
+      "by_group_F1": {
+        "multi_or_occluded": 0.815,
+        "small_or_camouflaged": 0.975,
+        "moth_adult": 0.957,
+        "butterfly_standard": 0.984
+      },
+      "by_group_FP_neg": {
+        "hard_neg_lookalike": 1,
+        "hard_neg_immature": 0,
+        "empty_habitat": 0
+      }
+    },
+    {
+      "score_threshold": 0.0,
+      "nms_iou": 0.5,
+      "expand": 0.02,
+      "F1@0.5": 0.921595598349381,
+      "precision": 0.9279778393351801,
+      "recall": 0.9153005464480874,
+      "F1@0.75": 0.7620357634112792,
+      "TP": 335,
+      "FP": 26,
+      "FN": 31,
+      "FP_on_neg": 14,
+      "neg_photos_with_FP": 7,
+      "by_group_F1": {
+        "multi_or_occluded": 0.82,
+        "small_or_camouflaged": 0.975,
+        "moth_adult": 0.957,
+        "butterfly_standard": 0.984
+      },
+      "by_group_FP_neg": {
+        "hard_neg_lookalike": 1,
+        "hard_neg_immature": 0,
+        "empty_habitat": 0
+      }
+    },
+    {
+      "score_threshold": 0.0,
+      "nms_iou": 0.7,
+      "expand": 0.02,
+      "F1@0.5": 0.9178082191780822,
+      "precision": 0.9203296703296703,
+      "recall": 0.9153005464480874,
+      "F1@0.75": 0.7616438356164383,
+      "TP": 335,
+      "FP": 29,
+      "FN": 31,
+      "FP_on_neg": 14,
+      "neg_photos_with_FP": 7,
+      "by_group_F1": {
+        "multi_or_occluded": 0.81,
+        "small_or_camouflaged": 0.975,
+        "moth_adult": 0.957,
+        "butterfly_standard": 0.984
+      },
+      "by_group_FP_neg": {
+        "hard_neg_lookalike": 1,
+        "hard_neg_immature": 0,
+        "empty_habitat": 0
+      }
+    },
+    {
+      "score_threshold": 0.0,
+      "nms_iou": null,
+      "expand": 0.04,
+      "F1@0.5": 0.9073569482288828,
+      "precision": 0.904891304347826,
+      "recall": 0.9098360655737705,
+      "F1@0.75": 0.7574931880108992,
+      "TP": 333,
+      "FP": 35,
+      "FN": 33,
+      "FP_on_neg": 14,
+      "neg_photos_with_FP": 7,
+      "by_group_F1": {
+        "multi_or_occluded": 0.781,
+        "small_or_camouflaged": 0.975,
+        "moth_adult": 0.957,
+        "butterfly_standard": 0.984
+      },
+      "by_group_FP_neg": {
+        "hard_neg_lookalike": 1,
+        "hard_neg_immature": 0,
+        "empty_habitat": 0
+      }
+    },
+    {
+      "score_threshold": 0.0,
+      "nms_iou": 0.3,
+      "expand": 0.04,
+      "F1@0.5": 0.9146005509641874,
+      "precision": 0.9222222222222223,
+      "recall": 0.907103825136612,
+      "F1@0.75": 0.7603305785123967,
+      "TP": 332,
+      "FP": 28,
+      "FN": 34,
+      "FP_on_neg": 14,
+      "neg_photos_with_FP": 7,
+      "by_group_F1": {
+        "multi_or_occluded": 0.798,
+        "small_or_camouflaged": 0.975,
+        "moth_adult": 0.957,
+        "butterfly_standard": 0.984
+      },
+      "by_group_FP_neg": {
+        "hard_neg_lookalike": 1,
+        "hard_neg_immature": 0,
+        "empty_habitat": 0
+      }
+    },
+    {
+      "score_threshold": 0.0,
+      "nms_iou": 0.5,
+      "expand": 0.04,
+      "F1@0.5": 0.9160935350756534,
+      "precision": 0.9224376731301939,
+      "recall": 0.9098360655737705,
+      "F1@0.75": 0.7620357634112792,
+      "TP": 333,
+      "FP": 28,
+      "FN": 33,
+      "FP_on_neg": 14,
+      "neg_photos_with_FP": 7,
+      "by_group_F1": {
+        "multi_or_occluded": 0.803,
+        "small_or_camouflaged": 0.975,
+        "moth_adult": 0.957,
+        "butterfly_standard": 0.984
+      },
+      "by_group_FP_neg": {
+        "hard_neg_lookalike": 1,
+        "hard_neg_immature": 0,
+        "empty_habitat": 0
+      }
+    },
+    {
+      "score_threshold": 0.0,
+      "nms_iou": 0.7,
+      "expand": 0.04,
+      "F1@0.5": 0.9123287671232877,
+      "precision": 0.9148351648351648,
+      "recall": 0.9098360655737705,
+      "F1@0.75": 0.7616438356164383,
+      "TP": 333,
+      "FP": 31,
+      "FN": 33,
+      "FP_on_neg": 14,
+      "neg_photos_with_FP": 7,
+      "by_group_F1": {
+        "multi_or_occluded": 0.794,
+        "small_or_camouflaged": 0.975,
+        "moth_adult": 0.957,
+        "butterfly_standard": 0.984
+      },
+      "by_group_FP_neg": {
+        "hard_neg_lookalike": 1,
+        "hard_neg_immature": 0,
+        "empty_habitat": 0
+      }
+    }
+  ]
+}

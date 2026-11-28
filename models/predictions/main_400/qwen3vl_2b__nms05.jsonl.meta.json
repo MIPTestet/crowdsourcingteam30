@@ -1,0 +1,34 @@
+{
+  "raw": "predictions/main_400/raw/qwen3vl_2b.jsonl",
+  "postprocess": {
+    "nms_iou": 0.5
+  },
+  "raw_meta": {
+    "config": {
+      "name": "qwen3vl_2b",
+      "model": "qwen3vl",
+      "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+      "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+      "prompt": "Detect every adult butterfly or moth in this image. Draw one tight box per individual, covering its visible wings, body and antennae. Do not box caterpillars, pupae, other insects (dragonflies, bees, wasps, flies) or shadows. Answer only with a JSON list like [{\"bbox_2d\": [x1, y1, x2, y2], \"label\": \"butterfly\"}]. If there are no adult butterflies or moths, answer [].",
+      "coord_scale": 1000,
+      "max_new_tokens": 512,
+      "load_in_4bit": false,
+      "postprocess": {},
+      "_model_path": "hf_models/qwen3vl_2b"
+    },
+    "config_path": "configs/qwen3vl_2b.json",
+    "resolved_revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+    "images_dir": "data/images/bbox_main",
+    "n_photos": 400,
+    "n_errors": 0,
+    "device": "cuda",
+    "device_name": "NVIDIA H200",
+    "torch": "2.13.0+cu130",
+    "transformers": "5.14.1",
+    "python": "3.12.13",
+    "model_load_s": 4.96,
+    "total_infer_s": 342.08,
+    "mean_s_per_image": 0.8552,
+    "finished_utc": "2026-11-20T13:07:09.941133+00:00"
+  }
+}
